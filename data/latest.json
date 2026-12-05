@@ -1,0 +1,850 @@
+{
+  "generatedAt": "2026-12-05T14:02:12.592Z",
+  "repos": [
+    {
+      "name": "Anounymous-Forum",
+      "fullName": "EbrightOD/Anounymous-Forum",
+      "url": "https://github.com/EbrightOD/Anounymous-Forum",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-12-05T07:33:48Z",
+        "daysSinceLastPush": 0
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "completed",
+        "latestConclusion": "success",
+        "runUrl": "https://github.com/EbrightOD/Anounymous-Forum/actions/runs/47494680182"
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "API-integration",
+      "fullName": "EbrightOD/API-integration",
+      "url": "https://github.com/EbrightOD/API-integration",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-11-06T07:33:48Z",
+        "daysSinceLastPush": 29
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "completed",
+        "latestConclusion": "success",
+        "runUrl": "https://github.com/EbrightOD/API-integration/actions/runs/42181690973"
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "Client-Nexus-System",
+      "fullName": "EbrightOD/Client-Nexus-System",
+      "url": "https://github.com/EbrightOD/Client-Nexus-System",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-09-29T09:08:14Z",
+        "daysSinceLastPush": 67
+      },
+      "ci": {
+        "hasWorkflows": false,
+        "latestStatus": null,
+        "latestConclusion": null,
+        "runUrl": null
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "DAHYUNI",
+      "fullName": "EbrightOD/DAHYUNI",
+      "url": "https://github.com/EbrightOD/DAHYUNI",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-12-01T03:11:18Z",
+        "daysSinceLastPush": 4
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "completed",
+        "latestConclusion": "failure",
+        "runUrl": "https://github.com/EbrightOD/DAHYUNI/actions/runs/46093782139"
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 1,
+        "oldestOpenPrDays": 43
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "red",
+      "notes": [
+        "Latest CI run failed",
+        "Dependency vulnerability alerts disabled",
+        "Oldest open PR is 43 days old"
+      ]
+    },
+    {
+      "name": "DoomMaster",
+      "fullName": "EbrightOD/DoomMaster",
+      "url": "https://github.com/EbrightOD/DoomMaster",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-07-03T02:44:46Z",
+        "daysSinceLastPush": 155
+      },
+      "ci": {
+        "hasWorkflows": false,
+        "latestStatus": null,
+        "latestConclusion": null,
+        "runUrl": null
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "No push in 155 days",
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "ebright-internal-dashboard_v1.0",
+      "fullName": "EbrightOD/ebright-internal-dashboard_v1.0",
+      "url": "https://github.com/EbrightOD/ebright-internal-dashboard_v1.0",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "master",
+        "lastPushedAt": "2026-12-05T04:59:50Z",
+        "daysSinceLastPush": 0
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "completed",
+        "latestConclusion": "success",
+        "runUrl": "https://github.com/EbrightOD/ebright-internal-dashboard_v1.0/actions/runs/47481488590"
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "ebright-landing",
+      "fullName": "EbrightOD/ebright-landing",
+      "url": "https://github.com/EbrightOD/ebright-landing",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-06-18T11:57:02Z",
+        "daysSinceLastPush": 170
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "completed",
+        "latestConclusion": "success",
+        "runUrl": "https://github.com/EbrightOD/ebright-landing/actions/runs/27757755963"
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "No push in 170 days",
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "ebright-website",
+      "fullName": "EbrightOD/ebright-website",
+      "url": "https://github.com/EbrightOD/ebright-website",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-11-06T07:30:14Z",
+        "daysSinceLastPush": 29
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "completed",
+        "latestConclusion": "success",
+        "runUrl": "https://github.com/EbrightOD/ebright-website/actions/runs/42181294481"
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "ebright-website-V2",
+      "fullName": "EbrightOD/ebright-website-V2",
+      "url": "https://github.com/EbrightOD/ebright-website-V2",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-06-19T03:24:25Z",
+        "daysSinceLastPush": 169
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "completed",
+        "latestConclusion": "success",
+        "runUrl": "https://github.com/EbrightOD/ebright-website-V2/actions/runs/27803416616"
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "No push in 169 days",
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "ebrightsms",
+      "fullName": "EbrightOD/ebrightsms",
+      "url": "https://github.com/EbrightOD/ebrightsms",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-12-05T08:02:04Z",
+        "daysSinceLastPush": 0
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "completed",
+        "latestConclusion": "success",
+        "runUrl": "https://github.com/EbrightOD/ebrightsms/actions/runs/47497014741"
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "ebright_cep",
+      "fullName": "EbrightOD/ebright_cep",
+      "url": "https://github.com/EbrightOD/ebright_cep",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-09-19T05:48:41Z",
+        "daysSinceLastPush": 77
+      },
+      "ci": {
+        "hasWorkflows": false,
+        "latestStatus": null,
+        "latestConclusion": null,
+        "runUrl": null
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "Ebright_OSC_V2",
+      "fullName": "EbrightOD/Ebright_OSC_V2",
+      "url": "https://github.com/EbrightOD/Ebright_OSC_V2",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-12-05T12:15:49Z",
+        "daysSinceLastPush": 0
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "completed",
+        "latestConclusion": "success",
+        "runUrl": "https://github.com/EbrightOD/Ebright_OSC_V2/actions/runs/47494797330"
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "Ebrigth_OSC",
+      "fullName": "EbrightOD/Ebrigth_OSC",
+      "url": "https://github.com/EbrightOD/Ebrigth_OSC",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-12-05T10:03:46Z",
+        "daysSinceLastPush": 0
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "completed",
+        "latestConclusion": "success",
+        "runUrl": "https://github.com/EbrightOD/Ebrigth_OSC/actions/runs/47505297079"
+      },
+      "issuesPrs": {
+        "openIssueCount": 1,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "Emp_Folder",
+      "fullName": "EbrightOD/Emp_Folder",
+      "url": "https://github.com/EbrightOD/Emp_Folder",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-07-22T08:12:43Z",
+        "daysSinceLastPush": 136
+      },
+      "ci": {
+        "hasWorkflows": false,
+        "latestStatus": null,
+        "latestConclusion": null,
+        "runUrl": null
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "No push in 136 days",
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "get_health_check",
+      "fullName": "EbrightOD/get_health_check",
+      "url": "https://github.com/EbrightOD/get_health_check",
+      "private": false,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-12-05T04:06:49Z",
+        "daysSinceLastPush": 0
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "in_progress",
+        "latestConclusion": null,
+        "runUrl": "https://github.com/EbrightOD/get_health_check/actions/runs/47528215595"
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "Inventory",
+      "fullName": "EbrightOD/Inventory",
+      "url": "https://github.com/EbrightOD/Inventory",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-12-02T13:38:33Z",
+        "daysSinceLastPush": 3
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "completed",
+        "latestConclusion": "success",
+        "runUrl": "https://github.com/EbrightOD/Inventory/actions/runs/42971785968"
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "MasterTracker",
+      "fullName": "EbrightOD/MasterTracker",
+      "url": "https://github.com/EbrightOD/MasterTracker",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-06-04T07:48:21Z",
+        "daysSinceLastPush": 184
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "completed",
+        "latestConclusion": "success",
+        "runUrl": "https://github.com/EbrightOD/MasterTracker/actions/runs/26938354268"
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "No push in 184 days",
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "OpenClaw_Consultation-Transcript",
+      "fullName": "EbrightOD/OpenClaw_Consultation-Transcript",
+      "url": "https://github.com/EbrightOD/OpenClaw_Consultation-Transcript",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-12-05T11:22:57Z",
+        "daysSinceLastPush": 0
+      },
+      "ci": {
+        "hasWorkflows": false,
+        "latestStatus": null,
+        "latestConclusion": null,
+        "runUrl": null
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 1,
+        "oldestOpenPrDays": 3
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "Opticor",
+      "fullName": "EbrightOD/Opticor",
+      "url": "https://github.com/EbrightOD/Opticor",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-10-07T03:23:51Z",
+        "daysSinceLastPush": 59
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "completed",
+        "latestConclusion": "success",
+        "runUrl": "https://github.com/EbrightOD/Opticor/actions/runs/37566554087"
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "OptiDept",
+      "fullName": "EbrightOD/OptiDept",
+      "url": "https://github.com/EbrightOD/OptiDept",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-01-22T04:35:11Z",
+        "daysSinceLastPush": 317
+      },
+      "ci": {
+        "hasWorkflows": false,
+        "latestStatus": null,
+        "latestConclusion": null,
+        "runUrl": null
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "No push in 317 days",
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "red-alert",
+      "fullName": "EbrightOD/red-alert",
+      "url": "https://github.com/EbrightOD/red-alert",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-11-27T07:09:38Z",
+        "daysSinceLastPush": 8
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "completed",
+        "latestConclusion": "success",
+        "runUrl": "https://github.com/EbrightOD/red-alert/actions/runs/45956545276"
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "scanner-2",
+      "fullName": "EbrightOD/scanner-2",
+      "url": "https://github.com/EbrightOD/scanner-2",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-04-17T10:31:32Z",
+        "daysSinceLastPush": 232
+      },
+      "ci": {
+        "hasWorkflows": false,
+        "latestStatus": null,
+        "latestConclusion": null,
+        "runUrl": null
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "No push in 232 days",
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "website_landing_page",
+      "fullName": "EbrightOD/website_landing_page",
+      "url": "https://github.com/EbrightOD/website_landing_page",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-05-13T11:06:42Z",
+        "daysSinceLastPush": 206
+      },
+      "ci": {
+        "hasWorkflows": false,
+        "latestStatus": null,
+        "latestConclusion": null,
+        "runUrl": null
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "No push in 206 days",
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "wixwebsite",
+      "fullName": "EbrightOD/wixwebsite",
+      "url": "https://github.com/EbrightOD/wixwebsite",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-05-12T07:23:36Z",
+        "daysSinceLastPush": 207
+      },
+      "ci": {
+        "hasWorkflows": true,
+        "latestStatus": "completed",
+        "latestConclusion": "failure",
+        "runUrl": "https://github.com/EbrightOD/wixwebsite/actions/runs/25719851058"
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "red",
+      "notes": [
+        "Latest CI run failed",
+        "No push in 207 days",
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "YQ_TaskManager",
+      "fullName": "EbrightOD/YQ_TaskManager",
+      "url": "https://github.com/EbrightOD/YQ_TaskManager",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-07-16T09:17:46Z",
+        "daysSinceLastPush": 142
+      },
+      "ci": {
+        "hasWorkflows": false,
+        "latestStatus": null,
+        "latestConclusion": null,
+        "runUrl": null
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "No push in 142 days",
+        "Dependency vulnerability alerts disabled"
+      ]
+    },
+    {
+      "name": "zoom-salestrail-overlay",
+      "fullName": "EbrightOD/zoom-salestrail-overlay",
+      "url": "https://github.com/EbrightOD/zoom-salestrail-overlay",
+      "private": true,
+      "archived": false,
+      "activity": {
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-11-26T09:33:15Z",
+        "daysSinceLastPush": 9
+      },
+      "ci": {
+        "hasWorkflows": false,
+        "latestStatus": null,
+        "latestConclusion": null,
+        "runUrl": null
+      },
+      "issuesPrs": {
+        "openIssueCount": 0,
+        "openPrCount": 0,
+        "oldestOpenPrDays": null
+      },
+      "security": {
+        "vulnerabilityAlertsEnabled": false,
+        "dependabotAlertCount": null,
+        "dependabotAlertsAccessible": false
+      },
+      "status": "yellow",
+      "notes": [
+        "Dependency vulnerability alerts disabled"
+      ]
+    }
+  ]
+}
